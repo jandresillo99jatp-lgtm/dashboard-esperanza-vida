@@ -1,9 +1,9 @@
 # 🌎 ¿De qué depende cuánto vive la gente en cada país?
 ### Dashboard interactivo del EDA *Life Expectancy (WHO)*, 2000–2015
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](PEGAR_AQUI_URL_DE_STREAMLIT)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://esperanza-vida-javier.streamlit.app)
 
-**Dashboard publicado:** PEGAR_AQUI_URL_DE_STREAMLIT
+**Dashboard publicado:** https://esperanza-vida-javier.streamlit.app
 
 ## Descripción del proyecto
 
@@ -40,8 +40,8 @@ La pregunta que guía el análisis es: *¿qué factores están más asociados co
 1. Instale Python 3.10 o superior.
 2. Clone el repositorio:
    ```bash
-   git clone PEGAR_AQUI_URL_DE_GITHUB.git
-   cd NOMBRE_DEL_REPOSITORIO
+   git clone https://github.com/jandresillo99jatp-lgtm/dashboard-esperanza-vida.git
+   cd dashboard-esperanza-vida
    ```
 3. (Opcional) Cree y active un entorno virtual:
    ```bash
